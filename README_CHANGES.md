@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Corrected spelling in documentation, MDF and comments, the CAN4VSCP bus name and mailto links.
 - Changed license to MIT (54e31e3)
 - added r/w to spi eeprom (6f65896)
 - Switch to mqx 4.2 classic (42adb04)

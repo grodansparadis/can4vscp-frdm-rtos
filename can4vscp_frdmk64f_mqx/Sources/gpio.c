@@ -24,7 +24,7 @@ void GPIO_init() {
 		printf("Initializing CAN_stb as output failed.\n");
 		_task_block();
 	}
-	/* swich pin functionality (MUX) to GPIO mode */
+	/* switch pin functionality (MUX) to GPIO mode */
 	lwgpio_set_functionality(&CAN_stb, BSP_ARDUINO_GPIO2_MUX_GPIO);
 
 	/* write logical 0 to the pin */
@@ -42,6 +42,6 @@ void GPIO_init() {
 		printf("Initializing LED1 GPIO as output failed.\n");
 		_task_block();
 	}
-	/* swich pin functionality (MUX) to GPIO mode */
+	/* switch pin functionality (MUX) to GPIO mode */
 	lwgpio_set_functionality(&led1, BSP_LED1_MUX_GPIO);
 }

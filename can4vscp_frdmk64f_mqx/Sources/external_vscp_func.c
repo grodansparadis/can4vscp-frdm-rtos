@@ -76,11 +76,11 @@ int8_t getCANFrame(uint32_t *pid, uint8_t *pdlc, uint8_t *pdata);
 /*!
     Get a VSCP frame
     @param pvscpclass Pointer to variable that will get VSCP class.
-    @param pvscptype Ponter to variable which will get VSCP type.
+    @param pvscptype Pointer to variable which will get VSCP type.
     @param pNodeId Pointer to variable which will get nodeid.
     @param pPriority Pointer to variable which will get priority (0-7).
     @param pSize Pointer to variable that will get data size.
-    @param pData pinter to array that will get event data.
+    @param pData pointer to array that will get event data.
     @return TRUE on success.
  */
 int8_t getVSCPFrame(uint16_t *pvscpclass,
@@ -478,7 +478,7 @@ void doWork(void)
 				temp_low_alarm |= (1 << i);
 
 				// Set module alarm flag
-				// Note that this bit is set even if we are uanble
+				// Note that this bit is set even if we are unable
 				// to send an alarm event.
 				vscp_alarmstatus |= MODULE_LOW_ALARM;
 
@@ -545,7 +545,7 @@ void doWork(void)
 				temp_high_alarm |= (1 << i);
 
 				// Set module alarm flag
-				// Note that this bit is set even if we are uanble
+				// Note that this bit is set even if we are unable
 				// to send an alarm event.
 				vscp_alarmstatus |= MODULE_HIGH_ALARM;
 
@@ -611,7 +611,7 @@ void doWork(void)
 				accel_high_alarm |= (1 << i);
 
 				// Set module alarm flag
-				// Note that this bit is set even if we are uanble
+				// Note that this bit is set even if we are unable
 				// to send an alarm event.
 				vscp_alarmstatus |= MODULE_HIGH_ALARM;
 

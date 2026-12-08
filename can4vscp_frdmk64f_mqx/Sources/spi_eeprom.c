@@ -21,7 +21,7 @@
 #define DUMMY_PATTERN				   0x55
 
 
-/* Funtion prototypes */
+/* Function prototypes */
 
 //extern void    memory_chip_erase (MQX_FILE_PTR spifd);
 static void    eeprom_set_write_latch (MQX_FILE_PTR spifd, bool enable);
